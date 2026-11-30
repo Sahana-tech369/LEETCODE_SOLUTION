@@ -15,6 +15,7 @@
 | [0053-maximum-subarray](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0238-product-of-array-except-self](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0238-product-of-array-except-self) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2574-left-and-right-sum-differences](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/2574-left-and-right-sum-differences) |
 ## Binary Search
@@ -67,6 +68,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0238-product-of-array-except-self) |
 | [2574-left-and-right-sum-differences](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/2574-left-and-right-sum-differences) |
 ## Counting Sort
 |  |
