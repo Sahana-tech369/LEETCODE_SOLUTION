@@ -10,6 +10,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0011-container-with-most-water) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -59,6 +60,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0242-valid-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
