@@ -22,6 +22,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0283-move-zeroes) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2574-left-and-right-sum-differences](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/2574-left-and-right-sum-differences) |
 ## Binary Search
@@ -54,6 +55,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0011-container-with-most-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
 | ------- |
