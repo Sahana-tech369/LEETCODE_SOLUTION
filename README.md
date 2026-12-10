@@ -46,6 +46,7 @@
 | [0006-zigzag-conversion](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0020-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0242-valid-anagram) |
 ## Math
 |  |
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0011-container-with-most-water) |
+| [0125-valid-palindrome](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0283-move-zeroes) |
 ## Greedy
