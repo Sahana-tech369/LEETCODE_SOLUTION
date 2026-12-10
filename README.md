@@ -13,6 +13,7 @@
 | [0001-two-sum](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -45,6 +46,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0008-string-to-integer-atoi) |
+| [0014-longest-common-prefix](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0242-valid-anagram) |
@@ -154,4 +156,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0169-majority-element) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
