@@ -26,6 +26,7 @@
 | [0217-contains-duplicate](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0283-move-zeroes) |
+| [0704-binary-search](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0704-binary-search) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2574-left-and-right-sum-differences](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/2574-left-and-right-sum-differences) |
 ## Binary Search
@@ -34,6 +35,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
 | ------- |
