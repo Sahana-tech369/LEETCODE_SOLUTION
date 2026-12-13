@@ -119,6 +119,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0155-min-stack) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -172,4 +173,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
