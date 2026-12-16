@@ -154,18 +154,22 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0102-binary-tree-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0102-binary-tree-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0102-binary-tree-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0200-number-of-islands) |
 ## Union-Find
 |  |
