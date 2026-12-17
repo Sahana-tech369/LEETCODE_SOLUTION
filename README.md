@@ -64,6 +64,7 @@
 | [0007-reverse-integer](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0013-roman-to-integer) |
+| [0089-gray-code](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0089-gray-code) |
 ## Two Pointers
 |  |
 | ------- |
@@ -204,4 +205,12 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0141-linked-list-cycle) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0089-gray-code) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
