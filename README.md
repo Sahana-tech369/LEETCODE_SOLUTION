@@ -64,6 +64,7 @@
 | [0007-reverse-integer](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0089-gray-code) |
 ## Two Pointers
 |  |
@@ -104,6 +105,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0198-house-robber) |
 ## Prefix Sum
@@ -213,4 +215,8 @@
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0089-gray-code) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
