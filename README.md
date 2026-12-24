@@ -28,6 +28,7 @@
 | [0217-contains-duplicate](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
 | [0704-binary-search](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0704-binary-search) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2574-left-and-right-sum-differences](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/2574-left-and-right-sum-differences) |
@@ -47,6 +48,7 @@
 | [0053-maximum-subarray](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
 ## String
 |  |
 | ------- |
@@ -91,6 +93,7 @@
 | [0169-majority-element](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Sorting
 |  |
@@ -100,6 +103,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Dynamic Programming
 |  |
@@ -117,6 +121,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Sliding Window
 |  |
@@ -149,10 +154,12 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
 ## Tree
 |  |
 | ------- |
@@ -219,4 +226,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0070-climbing-stairs) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
