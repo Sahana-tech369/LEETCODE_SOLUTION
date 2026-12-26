@@ -31,6 +31,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0739-daily-temperatures) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2574-left-and-right-sum-differences](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/2574-left-and-right-sum-differences) |
 ## Binary Search
@@ -139,6 +140,7 @@
 | [0020-valid-parentheses](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0232-implement-queue-using-stacks) |
+| [0739-daily-temperatures](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -236,4 +238,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0347-top-k-frequent-elements) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
