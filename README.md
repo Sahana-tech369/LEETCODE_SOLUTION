@@ -18,6 +18,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -60,6 +61,7 @@
 | [0013-roman-to-integer](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0424-longest-repeating-character-replacement) |
@@ -92,6 +94,7 @@
 | [0001-two-sum](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0217-contains-duplicate) |
@@ -104,6 +107,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sahana-tech369/LEETCODE_SOLUTION/tree/master/0217-contains-duplicate) |
